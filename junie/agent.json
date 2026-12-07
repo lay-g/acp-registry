@@ -57,56 +57,56 @@
     }
   },
   "preview": {
-    "version": "4303.1.0",
+    "version": "4304.1.0",
     "distribution": {
       "binary": {
         "darwin-aarch64": {
-          "archive": "https://github.com/JetBrains/junie/releases/download/4303.1/junie-nightly-4303.1-macos-aarch64.zip",
+          "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-macos-aarch64.zip",
           "cmd": "./Applications/junie.app/Contents/MacOS/junie",
           "args": [
             "--acp=true"
           ],
-          "sha256": "069e09ee9f672f7f13ca6d02203c3939c97edfe4c3ec45421ad0cf02a4df814c"
+          "sha256": "5ae648df14a800f0f97266c991dffa0dc7271a8b45ea143584748dd91e9c98c3"
         },
         "darwin-x86_64": {
-          "archive": "https://github.com/JetBrains/junie/releases/download/4303.1/junie-nightly-4303.1-macos-amd64.zip",
+          "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-macos-amd64.zip",
           "cmd": "./Applications/junie.app/Contents/MacOS/junie",
           "args": [
             "--acp=true"
           ],
-          "sha256": "6aab004ef84a4fa13bcb2ae4820f802d8d9008c80f2c6502b8a640594c24650a"
+          "sha256": "4f6feaa4f03af6029d3ed5effb4a10740104f6115576a8c387de3403cebbf2ab"
         },
         "linux-aarch64": {
-          "archive": "https://github.com/JetBrains/junie/releases/download/4303.1/junie-nightly-4303.1-linux-aarch64.zip",
+          "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-linux-aarch64.zip",
           "cmd": "./junie-app/bin/junie",
           "args": [
             "--acp=true"
           ],
-          "sha256": "e33bee7ebf97e7de3bcdf493a97ff3613715d5c1e5152bec640b92c2474564c7"
+          "sha256": "d4de560a1aa16680be76e5f91bfe2c8baa6b84f52985abc7706cb88d84530a1a"
         },
         "linux-x86_64": {
-          "archive": "https://github.com/JetBrains/junie/releases/download/4303.1/junie-nightly-4303.1-linux-amd64.zip",
+          "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-linux-amd64.zip",
           "cmd": "./junie-app/bin/junie",
           "args": [
             "--acp=true"
           ],
-          "sha256": "0a33a4af315af19f91b6793b0f0041973a0510b942c40770f65e486a00c559b3"
+          "sha256": "c4590759db3386ac3dd0c4ad26618b68d0e2f229970a867a930bfcda2b48705e"
         },
         "windows-x86_64": {
-          "archive": "https://github.com/JetBrains/junie/releases/download/4303.1/junie-nightly-4303.1-windows-amd64.zip",
+          "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-windows-amd64.zip",
           "cmd": "./junie/junie.exe",
           "args": [
             "--acp=true"
           ],
-          "sha256": "21cd0be23d43a28154fe85bed35de5df5f54be069ecc8eb818f2698255965828"
+          "sha256": "52a03291c7a16ba94086dc4cee7a40d1449fa2bc93c7b2caf43ace2b1c76864a"
         },
         "windows-aarch64": {
-          "archive": "https://github.com/JetBrains/junie/releases/download/4303.1/junie-nightly-4303.1-windows-aarch64.zip",
+          "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-windows-aarch64.zip",
           "cmd": "./junie/junie.exe",
           "args": [
             "--acp=true"
           ],
-          "sha256": "1c0fd727f68df9723601984484630ac8ae48c1262bfe10e77c70555e05ddfc02"
+          "sha256": "14561216bb00cc1ec096fdb4df09280a58974276327e29b7ced544eccdb218c0"
         }
       }
     }
