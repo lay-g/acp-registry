@@ -1,7 +1,7 @@
 {
   "id": "kilo",
   "name": "Kilo",
-  "version": "7.8.40",
+  "version": "7.9.0",
   "description": "The open source coding agent",
   "repository": "https://github.com/Kilo-Org/kilocode",
   "website": "https://kilo.ai/",
@@ -14,64 +14,64 @@
   "distribution": {
     "binary": {
       "darwin-aarch64": {
-        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-darwin-arm64.zip",
+        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-darwin-arm64.zip",
         "cmd": "./kilo",
         "args": [
           "acp"
         ],
-        "sha256": "16beea276f77d678d3eb4209e2e627747a8319f785deaf7152cdc8ab7fc51feb"
+        "sha256": "e16decdfc47d59c63b3f2dc4326db8a46a0db9be42dd7be126a3a1f908049d16"
       },
       "darwin-x86_64": {
-        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-darwin-x64.zip",
+        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-darwin-x64.zip",
         "cmd": "./kilo",
         "args": [
           "acp"
         ],
-        "sha256": "3d2112009592171228d32b5f09dc442fa06dd11759e1a9c61e79d305049f4da6"
+        "sha256": "d5687f9bbc69eb7429be7ecaf078391ac8b6caa36001c43ef2deb15a3824119f"
       },
       "linux-aarch64": {
-        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-linux-arm64.tar.gz",
+        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-linux-arm64.tar.gz",
         "cmd": "./kilo",
         "args": [
           "acp"
         ],
-        "sha256": "3e7b140cd446c09b1f48589085d7b4b975889e37255eb4d71ebf80b506f54661"
+        "sha256": "6a3d20acaf71092131201ecc3e7644f7f93394e2c2c280e39172816a241b5d0e"
       },
       "linux-x86_64": {
-        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-linux-x64.tar.gz",
+        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-linux-x64.tar.gz",
         "cmd": "./kilo",
         "args": [
           "acp"
         ],
-        "sha256": "5ccdd8972f1b57306c28e613a1810b87a95224d966b381897a12bdae4d9bf0d1"
+        "sha256": "eccc34f8d4cfbbc84390cd365f500b85e6de35c9d8b7064d97dec44af1279ff8"
       },
       "linux-aarch64-musl": {
-        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-linux-arm64-musl.tar.gz",
+        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-linux-arm64-musl.tar.gz",
         "cmd": "./kilo",
         "args": [
           "acp"
         ],
-        "sha256": "48013507cbe50dfb992aa31d0c67024433c6753765b98b948b014eff7d938312"
+        "sha256": "790a600c88e8557fc0212d9f122efad5ce8d164718f96477d77b35582f7154b4"
       },
       "linux-x86_64-musl": {
-        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-linux-x64-musl.tar.gz",
+        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-linux-x64-musl.tar.gz",
         "cmd": "./kilo",
         "args": [
           "acp"
         ],
-        "sha256": "00f1e06351ba1a7d022357fcfa1e3ff819d5abb2ae5751ba9e8004dd69128dbe"
+        "sha256": "0207d4f95025a6fd19e6d7f4293a651b80c01f98fd5b6245bf67a00f618d0225"
       },
       "windows-x86_64": {
-        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-windows-x64.zip",
+        "archive": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-windows-x64.zip",
         "cmd": "./kilo.exe",
         "args": [
           "acp"
         ],
-        "sha256": "5cf0ea4bb783837a719f5ee08f2607e509b0c63068d4144576ff057614baa171"
+        "sha256": "63c60d40cab0d50e1090bc266165dcf03f30fb4fcb993fabba44cf4dd90187b1"
       }
     },
     "npx": {
-      "package": "@kilocode/cli@7.8.40",
+      "package": "@kilocode/cli@7.9.0",
       "args": [
         "acp"
       ]
