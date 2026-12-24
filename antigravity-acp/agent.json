@@ -1,7 +1,7 @@
 {
   "id": "antigravity-acp",
   "name": "Google Antigravity",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "description": "Google\u2019s AI coding agent",
   "website": "https://antigravity.google/docs/ide/extensions",
   "authors": [
@@ -12,9 +12,9 @@
   "distribution": {
     "binary": {
       "darwin-aarch64": {
-        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/darwin-arm/cli_mac_arm64.tar.gz",
+        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/darwin-arm/cli_mac_arm64.tar.gz",
         "cmd": "./antigravity",
-        "sha256": "fd90cfb16d0d9b8a5c30941f87bbcab8abe88435bc020593df910b56254d785e",
+        "sha256": "3efb2d78bd8f0d22fa8114b04c915b242511fe7c857ebba16ab70a7126fa5ad8",
         "args": [
           "acp"
         ],
@@ -23,9 +23,9 @@
         }
       },
       "darwin-x86_64": {
-        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/darwin-x64/cli_mac_x64.tar.gz",
+        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/darwin-x64/cli_mac_x64.tar.gz",
         "cmd": "./antigravity",
-        "sha256": "15081ec762ded9a3557a212fe5940aed6ebe2324d3f1b3a8c4a1adcb5de00f64",
+        "sha256": "9429e0cc40d6c7cca1318101afb1896cfd5ac841b27ae7100b5293fa034ef5d7",
         "args": [
           "acp"
         ],
@@ -34,31 +34,31 @@
         }
       },
       "linux-x86_64": {
-        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/linux-x64/cli_linux_x64.tar.gz",
+        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-x64/cli_linux_x64.tar.gz",
         "cmd": "./antigravity",
         "args": [
           "acp"
         ],
-        "sha256": "1896de6a1430d1d3d2441dacba76750fa1c525186acb7bdba4fd1a17d727417d",
+        "sha256": "67034c90fbd89a50bf474a1031c2aef8a4af9233ee9bab085a103636cd417ff0",
         "env": {
           "AGY_CLI_DISABLE_AUTO_UPDATE": "true"
         }
       },
       "linux-aarch64": {
-        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/linux-arm/cli_linux_arm64.tar.gz",
+        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-arm/cli_linux_arm64.tar.gz",
         "cmd": "./antigravity",
         "args": [
           "acp"
         ],
-        "sha256": "5706f8bdf8214035790e93fd4c334a330c139fe1b1812ec56eb41c0d322e6fac",
+        "sha256": "eeade1b2b4f13bb950c1eceea202ba3ed3476ddc09a356ee442c711293361564",
         "env": {
           "AGY_CLI_DISABLE_AUTO_UPDATE": "true"
         }
       },
       "windows-x86_64": {
-        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/windows-x64/cli_windows_x64.exe",
+        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/windows-x64/cli_windows_x64.exe",
         "cmd": "./antigravity.exe",
-        "sha256": "9f3b942adc734bc916ee36238b067e23db4aa74da8e444358c0ce131b5e85a48",
+        "sha256": "a96005a611213c9136a0d54c3b842076c2ee93ee7fd40455e24bd84da1203018",
         "args": [
           "acp"
         ],
@@ -67,9 +67,9 @@
         }
       },
       "windows-aarch64": {
-        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/windows-arm/cli_windows_arm64.exe",
+        "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/windows-arm/cli_windows_arm64.exe",
         "cmd": "./antigravity.exe",
-        "sha256": "76e22e2223b55538ab8816ecd163fd4ba69a2a346f0a37789ac3aa53540f3137",
+        "sha256": "ab46ccac2745e9f5b8c7cd14a83eeb9a0f6788d2eb411aa9c4aebc38053b237c",
         "args": [
           "acp"
         ],
